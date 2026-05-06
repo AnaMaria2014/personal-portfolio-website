@@ -68,9 +68,9 @@ https://mywebportofolioiconaru.netlify.app/
 ## Contact
 
 - GitHub
-- LinkedIn
-- Email
+- LinkedIn: https://www.linkedin.com/in/ana-maria-iconaru-924935197/
+- Email: anna.marrya35ana@gmail.com
 
 ## Author
 
-Your Name
+Iconaru Ana-Maria
